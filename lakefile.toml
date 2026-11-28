@@ -1,0 +1,20 @@
+name = "linfty-svp"
+version = "0.1.0"
+keywords = ["math", "lattices", "svp"]
+defaultTargets = ["LinftySVP"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "625d8914199bc567cca9b91f90e8e5afafa5ae51"
+
+[[lean_lib]]
+name = "FastersvpLean"
+
+[[lean_lib]]
+name = "LinftySVP"
