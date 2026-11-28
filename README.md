@@ -2,7 +2,7 @@
 
 This repository contains a Lean 4 formalization of the two main theorems of
 
-> Yiming Gao, $\ell_\infty$ norm SVP in $\widetilde{O}(3^n)$, [arXiv:2611.00811](https://arxiv.org/abs/2611.00811).
+> Yiming Gao, $\ell_\infty$ norm SVP in $\widetilde{O}(3^n)$, [arXiv:2611.00811](https://arxiv.org/abs/2611.00811) ([PDF](paper/linfty_svp.pdf)).
 
 The formalization proves that **fixed, concrete programs** for a randomized machine satisfy the
 stated time, space and success bounds. It does not use any assumption beyond Lean's three
@@ -125,7 +125,7 @@ AI methodology section.
 
 ## License
 
-This repository is released under the [Apache License 2.0](LICENSE).
+The Lean code in this repository is released under the [Apache License 2.0](LICENSE).
 
 Two files adapt Apache-2.0 code from other projects and keep the original notices in their headers:
 
